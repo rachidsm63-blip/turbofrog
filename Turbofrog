@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TurboFrog ($TFROG)</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at 50% 40%, #220044 0%, #0a0820 60%, #000000 100%);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      max-width: 520px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .hero {
+      width: 100%;
+      border-radius: 16px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin: 10px 0;
+      color: #39ff14; /* أخضر نيون */
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 0;
+      color: #ffd700; /* ذهبي */
+    }
+
+    p {
+      font-size: 15px;
+      color: #cfdcff;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+      transition: all 0.2s ease-in-out;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #39ff14, #00ff99);
+      color: #000;
+    }
+
+    .btn-outline {
+      border: 1px solid #39ff14;
+      color: #39ff14;
+    }
+
+    footer {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- ضع هنا صورة العملة turbofrog.png -->
+    <img src="turbofrog.png" alt="TurboFrog logo" class="hero" />
+
+    <h1>TurboFrog</h1>
+    <h2>$TFROG</h2>
+    <p>🚀🐸 العملة الميمية الأسرع، تقفز إلى القمر! انضم للمجتمع وكن جزءًا من الثورة.</p>
+
+    <div class="buttons">
+      <a href="https://x.com/TFrogCoin?t=Enn4wYPMM2-8AXOLw10p_g&s=09" class="btn btn-primary">تابعنا على X</a>
+      <a href="https://t.me/TurboFrog_Official" class="btn btn-outline">انضم إلى تيليغرام</a>
+      <a href="#" class="btn btn-outline">العقد الذكي (قريبًا)</a>
+    </div>
+
+    <footer>© 2025 TurboFrog Coin</footer>
+  </div>
+</body>
+</html>
